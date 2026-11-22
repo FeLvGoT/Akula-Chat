@@ -1,11 +1,64 @@
+
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Чатик</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akula Chat</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <h1>Чатик</h1>
-    <p>Сайт работает.</p>
+
+    <div class="app">
+
+        <header class="header">
+            <h1>Akula Chat</h1>
+        </header>
+
+        <main class="chat">
+
+            <div class="messages" id="messages">
+
+                <div class="message">
+                    <div class="message-author">Akula System</div>
+                    <div class="message-text">
+                        Welcome to Akula Chat!
+                    </div>
+                </div>
+
+            </div>
+
+            <form class="message-form" id="messageForm">
+
+                <input
+                    type="text"
+                    id="nicknameInput"
+                    placeholder="Your nickname..."
+                    maxlength="20"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Enter a message..."
+                    autocomplete="off"
+                    maxlength="1000"
+                    required
+                >
+
+                <button type="submit">Send</button>
+
+            </form>
+
+        </main>
+
+    </div>
+
+    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+    <script src="app.js?v=3"></script>
+
+
 </body>
 </html>
