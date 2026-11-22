@@ -121,7 +121,17 @@ body {
         max-width: 85%;
     }
 
+    .message-form {
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .message-form input {
+        min-width: 0;
+    }
+
     .message-form button {
         padding: 12px;
+        flex-shrink: 0;
     }
 }
