@@ -1,15 +1,18 @@
+/* visiem hgtml elementierm */
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
+/* galvena lapa*/
 body {
     font-family: Arial, sans-serif;
     background: #f2f2f2;
     min-height: 100vh;
 }
 
+/*lietotnes konteiners */
 .app {
     width: 100%;
     max-width: 1000px;
@@ -24,6 +27,7 @@ body {
     flex-direction: column;
 }
 
+/* lietotnes noformējums*/
 .header {
     background: #222;
     color: white;
@@ -34,15 +38,13 @@ body {
     justify-content: space-between;
 }
 
+/* nosaukums */
 .header h1 {
     font-size: 24px;
 }
 
-.status {
-    color: #6cff6c;
-    font-size: 14px;
-}
 
+/* galvenās cata sadaļas noformējums*/
 .chat {
     flex: 1;
     min-height: 0;
@@ -51,12 +53,14 @@ body {
     flex-direction: column;
 }
 
+/* ziņojuma logas nboformējums*/
 .messages {
     flex: 1;
     overflow-y: auto;
     padding: 25px;
 }
 
+/* viena ziņojuma noformējums*/
 .message {
     max-width: 70%;
     margin-bottom: 15px;
@@ -66,15 +70,18 @@ body {
     overflow-wrap: anywhere;
 }
 
+/* autora noformējums */
 .message-author {
     font-weight: bold;
     margin-bottom: 5px;
 }
 
+/* teksta noformējums*/
 .message-text {
     color: #333;
 }
 
+/* ziņa ievadišanas noformejums */
 .message-form {
     display: flex;
     gap: 10px;
@@ -83,6 +90,7 @@ body {
     background: #fafafa;
 }
 
+/* ievades lauka noformējums */
 .message-form input {
     flex: 1;
     padding: 12px;
@@ -92,10 +100,12 @@ body {
     outline: none;
 }
 
+/* maina ievades lauka apmali - kad aktīvs*/
 .message-form input:focus {
     border-color: #555;
 }
 
+/* nosutīšanas poga */
 .message-form button {
     padding: 12px 20px;
     border: none;
@@ -106,30 +116,38 @@ body {
     font-size: 15px;
 }
 
+/* maina krasu, kad uz pogas atreodas kursors*/
 .message-form button:hover {
     background: #444;
 }
 
+/* pielago ekraniem kuri nepāarsnied 700 pikseļi*/
 @media (max-width: 700px) {
+    
+    /* mobilām iericēm */
     .app {
         height: 100vh;
         margin: 0;
         border-radius: 0;
     }
 
+    /* palielina zinu platumu*/
     .message {
         max-width: 85%;
     }
 
+    /* pielago ziņojuma formu ekrana platumam*/
     .message-form {
         box-sizing: border-box;
         width: 100%;
     }
 
+    /* ievades laukiem pielagoties pieejamai vietai*/
     .message-form input {
         min-width: 0;
     }
 
+    /* pielago pogu mobiliem telefoniem */
     .message-form button {
         padding: 12px;
         flex-shrink: 0;
