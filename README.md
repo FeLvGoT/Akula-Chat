@@ -301,17 +301,20 @@ Projekta tehniskā dokumentācija tiek sagatavota atsevišķi no šī README fai
 
 Dokumentācijā tiks iekļautas šādas tēmas:
 
-- Projekta mērķis, uzdevumi un prasības.
-- Sistēmas arhitektūra un izmantotās tehnoloģijas.
-- Servera un tīkla infrastruktūras konfigurācija.
-- Datubāzes struktūra un datu apmaiņa.
-- Backend darbības principi un API.
-- Frontend struktūra un lietotāja saskarne.
-- WebSocket komunikācijas darbības princips.
-- Lietotāju autentifikācijas plānotā realizācija.
+- Projekta mērķis, uzdevumi un risināmās problēmas apraksts.
+- Funkcionālās, nefunkcionālās un sistēmas tehniskās prasības.
+- Izmantotās tehnoloģijas un to izvēles pamatojums.
+- Sistēmas arhitektūra un projekta failu struktūra.
+- Datubāzes un lietotāja saskarnes projektējums.
+- Datu apmaiņas process un ziņojumu nosūtīšanas un saņemšanas shēma.
+- Backend un frontend realizācija.
+- Savienojums ar MariaDB datubāzi.
+- Lietotāja saskarnes izstrāde.
 - Sistēmas testēšana un iegūtie rezultāti.
-- Drošības risinājumi.
-- Projekta uzturēšana un turpmākās attīstības iespējas.
+- Sistēmas sagatavošana un palaišana serverī.
+- Domēna, Cloudflare Tunnel un SSH savienojuma konfigurācija.
+- Lietotnes lietošana un turpmākās attīstības iespējas.
+- Secinājumi, izmantotie avoti un pielikumi.
 
 
 ## Projekta attīstība
