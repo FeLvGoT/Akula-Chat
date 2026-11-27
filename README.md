@@ -26,9 +26,14 @@ Lietotnei jānodrošina šādas galvenās funkcijas:
 - Ziņojumu saglabāšana MariaDB datubāzē.
 - Jaunu ziņojumu saņemšana reāllaikā.
 - Pēdējo 100 ziņojumu vēstures ielāde.
-- Lietotāja segvārda saglabāšana pārlūkprogrammā.
+- Lietotāja nickname saglabāšana pārlūkprogrammā.
 - Adaptīvs lietotāja interfeiss datoriem un mobilajām ierīcēm.
-
+- Nickname un ziņojuma ievades lauku validācija.
+- Brīdinājums par tukšiem ievades laukiem.
+- Nickname un ziņojuma garuma ierobežojumu pārbaude.
+- Automātiska ritināšana līdz pēdējam ziņojumam.
+- Kļūdu apstrāde ziņojumu nosūtīšanas laikā.
+- Lietotāja ievadītā teksta droša attēlošana.
 
 ## Projekta tehnoloģijas
 
@@ -106,13 +111,15 @@ Lai palaistu projektu, nepieciešams:
 - Tīmekļa pārlūkprogramma.
 - Interneta pieslēgums, ja projektam piekļūst attālināti.
 - Konfigurēts domēns un Cloudflare Tunnel, ja projekts tiek publicēts internetā.
+- Python virtuālā vide (venv) projekta atkarību pārvaldībai.
+- Instalētas projekta bibliotēkas no requirements.txt faila.
 
 
 ## Instalēšana
 
 ### 1. Projekta lejupielāde
 
-Lejupielādējiet projektu un atveriet tā galveno direktoriju.
+Lejupielādējiet projektu (failus) un atveriet tā galveno direktoriju.
 
 ### 2. Virtuālās vides izveide
 
@@ -150,9 +157,40 @@ pip install -r backend/requirements.txt
 
 Palaidiet MariaDB serveri.
 
-Izpildiet faila `database/init.sql` SQL komandas, lai izveidotu datubāzi un nepieciešamo tabulu.
+```bash
+sudo systemctl start mariadb
+```
 
-Pirms izpildes nomainiet SQL failā norādīto `CHANGE_THIS_PASSWORD` uz savu paroli.
+Pārbaudiet, vai MariaDB darbojas:
+
+```bash
+sudo systemctl status mariadb
+```
+
+Pirms SQL faila izpildes atveriet database/init.sql un nomainiet CHANGE_THIS_PASSWORD uz savu paroli.
+
+Atveriet termināli projekta galvenajā mapē un izpildiet SQL failu:
+
+```bash
+sudo mariadb < database/init.sql
+```
+
+Pārbaudiet, vai datubāze ir izveidota:
+
+```bash
+sudo mariadb
+```
+
+MariaDB terminālī izpildiet:
+
+```bash
+SHOW DATABASES;
+USE akula_chat;
+SHOW TABLES;
+```
+
+Pārliecinieties, ka .env failā norādītā DB_PASSWORD vērtība sakrīt ar SQL failā izmantoto paroli.
+
 
 ### 5. Vides mainīgo konfigurēšana
 
@@ -170,7 +208,7 @@ DB_PASSWORD=CHANGE_THIS_PASSWORD
 
 Nomainiet `CHANGE_THIS_PASSWORD` uz iepriekš konfigurēto datubāzes lietotāja paroli.
 
-### 6. Servera palaišana
+### 6. Servera lokālā instalēšana un palaišana
 
 No projekta galvenās direktorijas palaidiet:
 
