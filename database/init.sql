@@ -1,4 +1,3 @@
-
 -- ==========================================
 -- Akula Chat - datubazes izveide
 -- MariaDB 10.11
@@ -31,7 +30,3 @@ IDENTIFIED BY 'CHANGE_THIS_PASSWORD';
 GRANT SELECT, INSERT, UPDATE, DELETE
 ON akula_chat.*
 TO 'akula_user'@'localhost';
-
--- ==========================================
--- Datubazes izveide ir pabeigta
--- ==========================================

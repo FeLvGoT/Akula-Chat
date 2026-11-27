@@ -1,25 +1,34 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Dokumenta kodējums un pielāgošana dažādām ierīcēm -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Lapas nosaukums -->
     <title>Akula Chat</title>
+
+    <!-- CSS faila pieslēgšana -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- Galvenais lietotnes konteiners -->
     <div class="app">
 
+        <!-- Virsraksts -->
         <header class="header">
             <h1>Akula Chat</h1>
         </header>
 
+        <!-- Cata saturs -->
         <main class="chat">
 
+            <!-- Zinojumu bloks -->
             <div class="messages" id="messages">
 
+                <!-- Testa ziņojums -->
                 <div class="message">
                     <div class="message-author">Akula System</div>
                     <div class="message-text">
@@ -29,8 +38,10 @@
 
             </div>
 
+            <!-- Ziņojuma nosūtīšanas forma -->
             <form class="message-form" id="messageForm">
 
+                <!-- Lietotāja nickname ievades lauks -->
                 <input
                     type="text"
                     id="nicknameInput"
@@ -39,6 +50,7 @@
                     required
                 >
 
+                <!-- Ziņojuma teksta ievades lauks -->
                 <input
                     type="text"
                     id="messageInput"
@@ -48,6 +60,7 @@
                     required
                 >
 
+                <!-- Ziņojuma nosūtīšanas poga -->
                 <button type="submit">Send</button>
 
             </form>
@@ -56,9 +69,11 @@
 
     </div>
 
+    <!-- Socket.IO bibliotēkas pieslēgšana -->
     <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
-    <script src="app.js?v=3"></script>
 
+    <!-- JavaScript lietotnes  pieslēgšana -->
+    <script src="app.js?v=3"></script>
 
 </body>
 </html>
