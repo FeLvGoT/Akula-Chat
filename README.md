@@ -62,6 +62,7 @@ Akula-Chat/
 ├── backend/
 │   ├── main.py
 │   ├── database.py
+│   ├── test_db.py
 │   └── requirements.txt
 │
 ├── frontend/
@@ -335,4 +336,4 @@ Projekta mērķis ir pakāpeniski izveidot daudzfunkcionālu tīmekļa platformu
 
 ## Autors
 
-Oļegs Lupars
+Sad Drama
